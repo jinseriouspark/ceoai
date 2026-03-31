@@ -19,8 +19,6 @@ const LIKERT_OPTIONS = [
   { value: 5, label: '매우 그렇다' },
 ]
 
-const CATEGORY_ORDER = ['problem_awareness', 'ceo_thinking', 'work_style', 'control_structure', 'system_leverage', 'dependency'] as const
-
 export default function DiagnosisPage() {
   const navigate = useNavigate()
   const [phase, setPhase] = useState<Phase>('subjective')
